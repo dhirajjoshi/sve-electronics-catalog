@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Smart Laptops | SVE Siddhi Vinayak Enterprise</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ffb4ab",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbca",
+                        "outline": "#8c909f",
+                        "on-secondary-fixed": "#002113",
+                        "on-surface-variant": "#c2c6d6",
+                        "surface": "#131313",
+                        "on-secondary": "#003824",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-primary": "#005ac2",
+                        "secondary-container": "#00a572",
+                        "on-tertiary-fixed": "#341100",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container": "#201f1f",
+                        "on-primary-fixed-variant": "#004395",
+                        "surface-bright": "#3a3939",
+                        "secondary": "#4edea3",
+                        "on-primary": "#002e6a",
+                        "on-secondary-container": "#00311f",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#552100",
+                        "surface-dim": "#131313",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "on-tertiary-fixed-variant": "#783200",
+                        "inverse-on-surface": "#313030",
+                        "primary": "#adc6ff",
+                        "on-error": "#690005",
+                        "on-surface": "#e5e2e1",
+                        "tertiary": "#ffb690",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-container": "#4d8eff",
+                        "tertiary-container": "#ec6a06",
+                        "on-background": "#e5e2e1",
+                        "surface-container-highest": "#353534",
+                        "on-primary-fixed": "#001a42",
+                        "secondary-fixed": "#6ffbbe",
+                        "outline-variant": "#424754",
+                        "surface-tint": "#adc6ff",
+                        "background": "#131313",
+                        "tertiary-fixed-dim": "#ffb690",
+                        "primary-fixed": "#d8e2ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-primary-container": "#00285d",
+                        "primary-fixed-dim": "#adc6ff",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-tertiary-container": "#4a1c00"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(58, 57, 57, 0.2);
+        }
+    </style>
+</head>
+
+<body class="font-body selection:bg-primary/30">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-[#131313]/80 backdrop-blur-xl">
+        <div
+            class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto font-['Space_Grotesk'] tracking-tight">
+            <div class="text-2xl font-bold tracking-tighter text-slate-100 dark:text-white">SVE</div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a class="text-slate-400 dark:text-slate-500 hover:text-white transition-colors hover:bg-white/5 dark:hover:bg-white/10 px-3 py-1 rounded"
+                    href="#">TVs</a>
+                <a class="text-blue-500 dark:text-[#3B82F6] font-semibold border-b-2 border-blue-500 px-3 py-1"
+                    href="#">Laptops</a>
+                <a class="text-slate-400 dark:text-slate-500 hover:text-white transition-colors hover:bg-white/5 dark:hover:bg-white/10 px-3 py-1 rounded"
+                    href="#">Washing Machines</a>
+                <a class="text-slate-400 dark:text-slate-500 hover:text-white transition-colors hover:bg-white/5 dark:hover:bg-white/10 px-3 py-1 rounded"
+                    href="#">Audio</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <button
+                    class="material-symbols-outlined text-slate-400 hover:text-white transition-all scale-95 active:opacity-80">shopping_cart</button>
+                <button
+                    class="material-symbols-outlined text-slate-400 hover:text-white transition-all scale-95 active:opacity-80">account_circle</button>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-32 pb-24">
+        <!-- Category Header -->
+        <header class="max-w-screen-2xl mx-auto px-8 mb-20">
+            <div class="max-w-3xl">
+                <h1 class="text-6xl md:text-8xl font-headline font-bold tracking-tighter text-on-surface mb-6">Smart
+                    Laptops</h1>
+                <p class="text-xl md:text-2xl text-on-surface-variant font-light leading-relaxed tracking-wide">
+                    Performance meets elegance. Designed for the modern professional.</p>
+            </div>
+        </header>
+        <section class="max-w-screen-2xl mx-auto px-8">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <!-- Left Column (Sidebar Filters) -->
+                <aside class="w-full lg:w-72 flex-shrink-0 space-y-12">
+                    <div class="space-y-8">
+                        <!-- Price Range -->
+                        <div>
+                            <h3 class="font-headline text-sm font-bold uppercase tracking-[0.2em] text-primary mb-6">
+                                Price Range</h3>
+                            <div class="space-y-4">
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">Under
+                                        $1000</span>
+                                </label>
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">$1000
+                                        - $2000</span>
+                                </label>
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">$2000+</span>
+                                </label>
+                            </div>
+                        </div>
+                        <!-- Brands -->
+                        <div>
+                            <h3 class="font-headline text-sm font-bold uppercase tracking-[0.2em] text-primary mb-6">
+                                Brands</h3>
+                            <div class="space-y-4">
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">SVE</span>
+                                </label>
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">Sony</span>
+                                </label>
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">Apple</span>
+                                </label>
+                            </div>
+                        </div>
+                        <!-- Features -->
+                        <div>
+                            <h3 class="font-headline text-sm font-bold uppercase tracking-[0.2em] text-primary mb-6">
+                                Features</h3>
+                            <div class="space-y-4">
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">OLED
+                                        Display</span>
+                                </label>
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">4K
+                                        Resolution</span>
+                                </label>
+                                <label class="flex items-center group cursor-pointer">
+                                    <input
+                                        class="rounded-sm bg-surface-container-highest border-none text-primary-container focus:ring-primary/20 w-5 h-5"
+                                        type="checkbox" />
+                                    <span
+                                        class="ml-4 text-on-surface-variant group-hover:text-on-surface transition-colors">Touchscreen</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                <!-- Right Column (Product Grid) -->
+                <div class="flex-1">
+                    <div class="flex justify-between items-end mb-12 pb-6 border-b border-white/5">
+                        <span class="text-sm font-medium tracking-widest uppercase text-outline">24 Products
+                            Found</span>
+                        <div class="flex items-center gap-2 group cursor-pointer">
+                            <span class="text-sm font-medium uppercase tracking-widest text-on-surface">Sort By:
+                                Recommended</span>
+                            <span
+                                class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">expand_more</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-16">
+                        <!-- Product Card 1 -->
+                        <div class="group cursor-pointer">
+                            <div
+                                class="aspect-square bg-surface-container-low overflow-hidden mb-6 flex items-center justify-center p-12 transition-all duration-500 group-hover:bg-surface-container-highest">
+                                <img alt="Laptop"
+                                    class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="minimalist studio shot of a sleek silver laptop on a dark matte surface with dramatic professional lighting and soft reflections"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO8_edE0ngaYUKgT82RYgPApl7C9Chvbzqb-vzDAIekpShny2-R3e3ym_-cJtBuRlfrF9niN3rw_XayIef9c-XAzBDPOi69AracWXvjT1o3Vsm1LPdKgcKijLE2r98VUonkCS1J4y5ODI-xctsJVTw5gzpn4PsbE23kWrVlHt8wNDWFVdm0miPzehz3PseEkuv-63bFOC2hnwDj57WuPLpqrjo2Z5akwK30CacO3ucS1t9cjEI76wjdTY0Jk8RSEYPbThj2LPwPgw" />
+                            </div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline text-xl font-medium text-on-surface">SVE Book Pro 16"</h3>
+                                <span
+                                    class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-secondary border border-secondary/20 rounded">In
+                                    Stock</span>
+                            </div>
+                            <p class="text-outline text-sm mb-4 leading-relaxed line-clamp-2">Ultra-performance 10-core
+                                processing for creative workflows.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-headline font-bold text-on-surface">$2,499.00</span>
+                                <button
+                                    class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300">
+                                    <span class="material-symbols-outlined">east</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product Card 2 -->
+                        <div class="group cursor-pointer">
+                            <div
+                                class="aspect-square bg-surface-container-low overflow-hidden mb-6 flex items-center justify-center p-12 transition-all duration-500 group-hover:bg-surface-container-highest">
+                                <img alt="Laptop"
+                                    class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="premium dark grey slim laptop floating against a deep charcoal background with subtle cyan rim lighting and high-tech aesthetic"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwNBO0TcZG1XCB6MuCJzAMjKsACKe7R4O2-aIRJriIUz6GK8n6SNVqtOAoRSW8wouWXYoL8FxS0MyjJd8h68QnxJYvVQLwFKK2ffZrCx3kezmk51iHpz2Qr-8FpY-wunhr1g_QmoJnIqjYAGGNj4U1W3h0g42LRjcJLOkJ5Zik4MhRII8iWHLrj57Z9F1NUFZaBH9kqR4-EtxHdH1iAWqmz9yMoN5GrEjt7B8TtwmMWwCPsCzOP-gYydYRnEQ_CaGmU7zGyRNTr9Y" />
+                            </div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline text-xl font-medium text-on-surface">Precision Air 14</h3>
+                                <span
+                                    class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-secondary border border-secondary/20 rounded">In
+                                    Stock</span>
+                            </div>
+                            <p class="text-outline text-sm mb-4 leading-relaxed line-clamp-2">The ultimate balance of
+                                portability and enduring battery life.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-headline font-bold text-on-surface">$1,299.00</span>
+                                <button
+                                    class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300">
+                                    <span class="material-symbols-outlined">east</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product Card 3 -->
+                        <div class="group cursor-pointer">
+                            <div
+                                class="aspect-square bg-surface-container-low overflow-hidden mb-6 flex items-center justify-center p-12 transition-all duration-500 group-hover:bg-surface-container-highest">
+                                <img alt="Laptop"
+                                    class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="close up of a modern laptop keyboard and screen in a dark room with soft blue neon atmospheric lighting"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmYms6YLFiMrd21s9yXjaxAD9n8NHNPy57Sb13A_TsoTo7e1qOy3WkPXnEgLAVKj6Um2u2e9C2W5LAnm9FpqrSOyLcrZrQtwKbkpQLvXTOZ72xzy3PmK-65lSERJjWhYzxw-dArB-ZdlC3Oi8kA75x7lSWfVAa4a4osiE4WA_egJrMrbIQzw2l2Xr_ekopOtEp5U86Y7l099l0HY4SE9d-bbMKrfprfT4UrWInidvu21OFgiGHnOQPjm-kugNufIEYdLJQYx3SLS0" />
+                            </div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline text-xl font-medium text-on-surface">Titan Studio Max</h3>
+                                <span
+                                    class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-secondary border border-secondary/20 rounded">In
+                                    Stock</span>
+                            </div>
+                            <p class="text-outline text-sm mb-4 leading-relaxed line-clamp-2">Enterprise-grade
+                                workstation for 3D rendering and data science.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-headline font-bold text-on-surface">$3,199.00</span>
+                                <button
+                                    class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300">
+                                    <span class="material-symbols-outlined">east</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product Card 4 -->
+                        <div class="group cursor-pointer">
+                            <div
+                                class="aspect-square bg-surface-container-low overflow-hidden mb-6 flex items-center justify-center p-12 transition-all duration-500 group-hover:bg-surface-container-highest">
+                                <img alt="Laptop"
+                                    class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="top view of a sleek open laptop showing a vibrant colorful screen on a minimalist dark wood desk"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtYRUSvg-QbGRJeFNV_UrCSzGCePL956DbS-7SRSmQ3FZNsXCYyK1X4cKAN3bGPvA13tD_rgXKiOEzpIN8YsBnS6BP487N18sbXeHWXyJQ66-nITWSOK1foHgNc31RhLDJSbY68DCcrZhEtvWoy09sMiukiNRrZN0g3WOqfJ__hDbudh4f6p9E1mfamV0xc-HDSTrHTEARKIQHZL7YxliwH7uQpGdp6B-o_yaRR9OUqOTJUmy-TJzjjUVHLXdxHa5I3oMbMlF9aic" />
+                            </div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline text-xl font-medium text-on-surface">OLED ZenBook S</h3>
+                                <span
+                                    class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-secondary border border-secondary/20 rounded">In
+                                    Stock</span>
+                            </div>
+                            <p class="text-outline text-sm mb-4 leading-relaxed line-clamp-2">Vivid OLED display with
+                                infinity edges and touch capability.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-headline font-bold text-on-surface">$1,899.00</span>
+                                <button
+                                    class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300">
+                                    <span class="material-symbols-outlined">east</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product Card 5 -->
+                        <div class="group cursor-pointer">
+                            <div
+                                class="aspect-square bg-surface-container-low overflow-hidden mb-6 flex items-center justify-center p-12 transition-all duration-500 group-hover:bg-surface-container-highest">
+                                <img alt="Laptop"
+                                    class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="side view of a thin metal laptop chassis showcasing a very slim profile and precision ports in cool blue light"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqnmfZjvCJMfuVO8I7Q1D6SNR6JeknyROgCf-gZHiPOG0HFVj6Rrak-tKtsxQ_Y-9m5CjCrCuYLu_8t3iOZUwDxs0hidynXnE-JXwzLSquhcFU9UiMgfcwdJylqBuM-1e0GavZsTJZIEI-C_pYPxRVE_zIsB28ybVqwjA-e756xh3z_GEGR1FoE8GaSHN26xgDO2MNbi7Fuw5IpXG7S2ysTBBxSCzE1vJ8USE6gsAOsxiw0UOnbJVm9PsLn6na8G66Hbrv0imE5h8" />
+                            </div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline text-xl font-medium text-on-surface">Velocity Edge 13</h3>
+                                <span
+                                    class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-secondary border border-secondary/20 rounded">In
+                                    Stock</span>
+                            </div>
+                            <p class="text-outline text-sm mb-4 leading-relaxed line-clamp-2">Built for high-velocity
+                                coding and multitasking on the move.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-headline font-bold text-on-surface">$1,099.00</span>
+                                <button
+                                    class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300">
+                                    <span class="material-symbols-outlined">east</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product Card 6 -->
+                        <div class="group cursor-pointer">
+                            <div
+                                class="aspect-square bg-surface-container-low overflow-hidden mb-6 flex items-center justify-center p-12 transition-all duration-500 group-hover:bg-surface-container-highest">
+                                <img alt="Laptop"
+                                    class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="professional workspace featuring a dark laptop with a minimalist glowing logo on the lid and soft ambient light"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHT5IkZ6uqyo2vFKrGPzhW-dzFQCUx0yBaX7YH7K1c7qanSaNSgVve1n3stCuE42BpXCS15zO67P59MMRm3VNYLbUvfZuMXLPUcjcvKP2UEoMyOegSFi3PTzd0sm97W59cCwNOwn9bAtaAM9QfNzj_KfzD6uri6C_WLI5jDglOC30W9rBtpgB1zwHWb9uxqXPgv9nHt7BP49cHlFeBvBQyzSiivkJtqFxOV9IUo7Q-Huq4tux1P6UypRZgAbyY2Y_RjtF70z6-lwA" />
+                            </div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline text-xl font-medium text-on-surface">SVE Vision Pro 15</h3>
+                                <span
+                                    class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-secondary border border-secondary/20 rounded">In
+                                    Stock</span>
+                            </div>
+                            <p class="text-outline text-sm mb-4 leading-relaxed line-clamp-2">4K UHD resolution for
+                                uncompromising visual precision.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-headline font-bold text-on-surface">$2,199.00</span>
+                                <button
+                                    class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300">
+                                    <span class="material-symbols-outlined">east</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="mt-24 flex items-center justify-center gap-4">
+                        <button
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/5 transition-colors">
+                            <span class="material-symbols-outlined text-outline">west</span>
+                        </button>
+                        <div class="flex items-center gap-2">
+                            <button class="w-12 h-12 rounded-full bg-primary text-on-primary font-bold">1</button>
+                            <button
+                                class="w-12 h-12 rounded-full hover:bg-white/5 text-on-surface-variant transition-colors">2</button>
+                            <button
+                                class="w-12 h-12 rounded-full hover:bg-white/5 text-on-surface-variant transition-colors">3</button>
+                            <span class="text-outline px-2">...</span>
+                            <button
+                                class="w-12 h-12 rounded-full hover:bg-white/5 text-on-surface-variant transition-colors">8</button>
+                        </div>
+                        <button
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/5 transition-colors">
+                            <span class="material-symbols-outlined text-outline">east</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full pt-20 pb-10 bg-[#131313] dark:bg-[#131313] border-t border-white/5">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-16 max-w-screen-2xl mx-auto font-['Inter'] text-sm tracking-wide uppercase">
+            <div class="text-lg font-black text-slate-100 mb-8 md:mb-0">SVE</div>
+            <div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+                <a class="text-slate-500 hover:text-blue-400 dark:hover:text-[#3B82F6] transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="text-slate-500 hover:text-blue-400 dark:hover:text-[#3B82F6] transition-colors" href="#">Terms
+                    of Service</a>
+                <a class="text-slate-500 hover:text-blue-400 dark:hover:text-[#3B82F6] transition-colors"
+                    href="#">Support</a>
+                <a class="text-slate-500 hover:text-blue-400 dark:hover:text-[#3B82F6] transition-colors"
+                    href="#">Contact</a>
+            </div>
+            <div class="text-slate-500 lowercase normal-case">
+                © 2026 Siddhi Vinayak Enterprise. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

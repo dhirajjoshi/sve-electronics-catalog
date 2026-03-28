@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0037b0;
+  --color-primary-container: #1d4ed8;
+  --color-on-primary-container: #cad3ff;
+  --color-primary-fixed-dim: #b7c4ff;
+  
+  --color-secondary: #515f74;
+  --color-secondary-container: #d5e3fd;
+  --color-on-secondary-container: #57657b;
+  
+  --color-tertiary: #7f2500;
+  --color-tertiary-container: #a73400;
+  --color-on-tertiary-container: #ffc9b7;
+  
+  /* Light Theme 'Bharat Tech Flow' tokens from Stitch */
+  --color-surface: #f7f9fb;
+  --color-on-surface: #191c1e;
+  --color-surface-dim: #d8dadc;
+  --color-surface-bright: #f7f9fb;
+  --color-surface-container-highest: #e0e3e5;
+  --color-surface-container-high: #e6e8ea;
+  --color-surface-container-low: #f2f4f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline-variant: #c4c5d7;
+  --color-on-surface-variant: #434655;
+  --color-outline: #747686;
+  
+  --font-headline: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-surface text-on-surface;
+  }
+}
